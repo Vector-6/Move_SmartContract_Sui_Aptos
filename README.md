@@ -1,18 +1,6 @@
 — See: [Changelog](./CHANGELOG.md)
 # Move Projects (Aptos Devnet)
 
-[![CI](https://github.com/root28root/move-projects/actions/workflows/move-ci.yml/badge.svg?branch=main)](https://github.com/root28root/move-projects/actions/workflows/move-ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-![Move](https://img.shields.io/badge/Move-Aptos%2FSui-blue)
-
-[![Hire me](https://img.shields.io/badge/Hire%20me-Issue%20Form-0A66C2?logo=github)](https://github.com/root28root/move-projects/issues/new?template=hire-me.yml)
-[![Discord](https://img.shields.io/badge/Discord-@rootmhz__-5865F2?logo=discord&logoColor=white)](https://discord.com/users/1047911417396875264)
-[![Telegram](https://img.shields.io/badge/Telegram-@Nikolai__Rootmhz-229ED9?logo=telegram&logoColor=white)](https://t.me/Nikolai_Rootmhz)
-[![Email](https://img.shields.io/badge/Email-007rootmhz%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:007rootmhz@gmail.com)
-
-**Hire me:** Move dev for Aptos/Sui — PoCs, mini-audits, porting logic to Move.  
-DM: @rootmhz / @Nikolai_Rootmhz • Email: 007rootmhz@gmail.com
-
 ---
 
 ## 👋 About
@@ -52,17 +40,5 @@ cd minimarket && aptos move compile && aptos move test --filter .
 
 Move (Sui/Aptos), Rust basics, Git & GitHub, smart-contracts design, testing & documentation.
 
-🎯 Goals
-
-Deliver production-ready smart contracts on Move; contribute to Aptos/Sui (bounties, grants, collaborations).
-
-## Need a PoC , mini-audit, or port to Move?
-DM @rootmhz • Email 007rootmhz@gmail.com • Hire: issues/new?template=hire-me.yml
-
-## Contacts
-- Discord: [@rootmhz_](https://discord.com/users/1047911417396875264)
-- Telegram: [@Nikolai_Rootmhz](https://t.me/Nikolai_Rootmhz)
-- Email: [007rootmhz@gmail.com](mailto:007rootmhz@gmail.com)
-- Hire me: [issue form](https://github.com/root28root/move-projects/issues/new?template=hire-me.yml)
 
 
